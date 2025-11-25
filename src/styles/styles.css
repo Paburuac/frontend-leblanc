@@ -1,0 +1,77 @@
+/* frontend/src/styles.css */
+
+/* 1. Usamos tu tema original del proyecto */
+@import "./custom.css";
+
+/* 2. Reset básico y corrección del scroll horizontal */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* 3. Sección principal de inicio (Home) */
+.hero-section {
+  background: linear-gradient(
+    180deg,
+    var(--color-cafe-oscuro),
+    var(--color-cafe)
+  );
+  color: var(--color-texto-claro);
+  padding: 4rem 0 3rem;
+}
+
+/* Contenedor del texto de bienvenida */
+.hero-section .hero-text {
+  max-width: 900px;
+}
+
+/* Encabezado principal */
+.hero-section h1 {
+  font-size: clamp(2.5rem, 3.2vw + 1rem, 3.5rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* Párrafo de descripción */
+.hero-section p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* 4. Carrusel de imágenes del Home */
+.hero-carousel-wrapper {
+  max-width: 900px;
+  margin: 2.5rem auto 0;
+}
+
+.hero-carousel-wrapper .carousel-item img {
+  border-radius: 12px;
+  object-fit: cover;
+  max-height: 420px;
+}
+
+/* Aseguramos que las imágenes nunca “rompan” el ancho de la página */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 5. Ajustes responsive */
+@media (max-width: 768px) {
+  .hero-section {
+    padding-top: 3rem;
+  }
+
+  .hero-carousel-wrapper {
+    margin-top: 2rem;
+  }
+}
